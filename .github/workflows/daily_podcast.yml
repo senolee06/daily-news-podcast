@@ -1,0 +1,40 @@
+name: Daily Podcast
+
+on:
+  schedule:
+    - cron: "23 20 * * *" # 台灣時間 04:23
+    - cron: "23 22 * * *" # 台灣時間 06:23 備援：GitHub 漏跑時補做，已有當天集數就跳過
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: daily-podcast
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Install CJK font (only when cover needs regenerating)
+        if: hashFiles('docs/cover.jpg') == ''
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk
+      - run: python test_main.py
+      - run: python main.py
+        env:
+          GDOC_ID: ${{ vars.GDOC_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Commit episode
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A docs
+          git diff --cached --quiet && exit 0
+          git commit -m "episode $(TZ=Asia/Taipei date +%F)"
+          git push

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>早辰日報</title>
+    <link>https://senolee06.github.io/daily-news-podcast/</link>
+    <atom:link href="https://senolee06.github.io/daily-news-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>zh-tw</language>
+    <description>每日早晨彙整台灣各大報的教育與時事新聞，以及國際局勢，比較各家報導並標明不同立場。本節目由 AI 彙整多家媒體報導，並以合成語音播報。</description>
+    <itunes:author>Seno</itunes:author>
+    <itunes:summary>每日早晨彙整台灣各大報的教育與時事新聞，以及國際局勢，比較各家報導並標明不同立場。本節目由 AI 彙整多家媒體報導，並以合成語音播報。</itunes:summary>
+    <itunes:image href="https://senolee06.github.io/daily-news-podcast/cover.jpg"/>
+    <itunes:category text="News"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:owner><itunes:name>Seno</itunes:name><itunes:email>bones0912@gmail.com</itunes:email></itunes:owner>
+    <item>
+      <title>早辰日報 2026-12-09</title>
+      <description>每日早晨彙整台灣各大報的教育與時事新聞，以及國際局勢，比較各家報導並標明不同立場。本節目由 AI 彙整多家媒體報導，並以合成語音播報。
+
+聯合新聞網 https://udn.com/news/story/6885/9928097
+自由時報 https://news.ltn.com.tw/news/life/breakingnews/5666195
+中央社 https://www.cna.com.tw/news/aipl/202612080115.aspx
+經濟日報 https://money.udn.com/money/story/7307/9926629
+中央社訊息平台 https://www.cna.com.tw/postwrite/chi/452353
+聯合新聞網 https://udn.com/news/story/7238/9928378
+經濟日報 https://money.udn.com/money/story/5612/9928402
+中央社 https://www.cna.com.tw/news/afe/202612080135.aspx
+中央社 https://www.cna.com.tw/news/afe/202612080032.aspx
+中央社 https://www.cna.com.tw/news/aipl/202612080337.aspx
+中央社 https://www.cna.com.tw/news/aipl/202612080139.aspx
+聯合新聞網 https://udn.com/news/story/7238/9928258
+聯合新聞網 https://udn.com/news/story/6809/9926214
+中央社 https://www.cna.com.tw/news/aopl/202612080157.aspx
+中央社 https://www.cna.com.tw/news/aopl/202612080134.aspx
+中央社 https://www.cna.com.tw/news/aloc/202612080054.aspx
+經濟日報 https://money.udn.com/money/story/5648/9928260
+經濟日報 https://money.udn.com/money/story/5648/9928267
+自由時報熱門新訊 https://market.ltn.com.tw/article/19151</description>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="true">https://senolee06.github.io/daily-news-podcast/episodes/2026-12-09.mp3</guid>
+      <enclosure url="https://senolee06.github.io/daily-news-podcast/episodes/2026-12-09.mp3" length="3084048" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>早辰日報 2026-12-08</title>
+      <description>每日早晨彙整台灣各大報的教育與時事新聞，以及國際局勢，比較各家報導並標明不同立場。本節目由 AI 彙整多家媒體報導，並以合成語音播報。
+
+聯合新聞網 https://udn.com/news/story/6885/9926629
+中央社 https://www.cna.com.tw/news/aipl/202612080115.aspx
+聯合新聞網 https://udn.com/news/story/6885/9924531
+聯合新聞網 https://udn.com/news/story/6885/9924689
+視傳媒 https://media.posu.tw/uninews_view.php?new_sn=152151
+中央社 https://www.cna.com.tw/news/afe/202612080135.aspx
+中央社 https://www.cna.com.tw/news/afe/202612080032.aspx
+旺得富理財網 https://wantrich.chinatimes.com/news/20261208900217-420101
+經濟日報 https://money.udn.com/money/story/5613/9924649
+中央社 https://www.cna.com.tw/news/aipl/202612080034.aspx
+中央社 https://www.cna.com.tw/news/aipl/202612080067.aspx
+中央社 https://www.cna.com.tw/news/aipl/202612080139.aspx
+公視新聞 https://news.pts.org.tw/article/837962
+中央社 https://www.cna.com.tw/news/aopl/202612080134.aspx
+經濟日報 https://money.udn.com/money/story/5599/9926192
+聯合新聞網 https://udn.com/news/story/6811/9927216
+半島電視台 https://www.aljazeera.com/news/
+DiploLab https://blogs.shu.edu/diplolab/2026/12/07/monday-december-7-2026/
+中央社 https://www.cna.com.tw/news/aloc/202612070047.aspx
+中央社 https://www.cna.com.tw/news/aloc/202612070268.aspx
+聯合電子報 https://paper.udn.com/udnpaper/PID0016/1710035/web/
+中央社 https://www.cna.com.tw/news/aloc/202612070142.aspx
+經濟日報 https://money.udn.com/money/story/7307/9924804</description>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="true">https://senolee06.github.io/daily-news-podcast/episodes/2026-12-08.mp3</guid>
+      <enclosure url="https://senolee06.github.io/daily-news-podcast/episodes/2026-12-08.mp3" length="3097008" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>

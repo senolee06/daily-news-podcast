@@ -1,0 +1,4 @@
+google-genai
+feedparser
+edge-tts
+pillow
