@@ -2,8 +2,9 @@ name: Daily Podcast
 
 on:
   schedule:
-    # 台灣時間 04:23 起每小時一次到 11:23；GitHub 排程常延遲或漏跑，已有當天集數就跳過
-    - cron: "23 20-23 * * *"
+    # 主觸發：cron-job.org 台灣時間 04:23 呼叫 workflow_dispatch
+    # 備援：05:23 起每小時一次到 11:23（GitHub 排程常延遲或漏跑），已有當天集數就跳過
+    - cron: "23 21-23 * * *"
     - cron: "23 0-3 * * *"
   workflow_dispatch:
 
@@ -18,6 +19,8 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # 排隊中的 run 也拿最新的 main，才看得到剛產生的集數
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
