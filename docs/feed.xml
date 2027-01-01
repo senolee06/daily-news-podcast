@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>早辰日報</title>
+    <link>https://senolee06.github.io/daily-news-podcast/</link>
+    <atom:link href="https://senolee06.github.io/daily-news-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>zh-tw</language>
+    <description>每日早晨彙整台灣各大報的教育與時事新聞，以及國際局勢，比較各家報導並標明不同立場。本節目由 AI 彙整多家媒體報導，並以合成語音播報。</description>
+    <itunes:author>Seno</itunes:author>
+    <itunes:summary>每日早晨彙整台灣各大報的教育與時事新聞，以及國際局勢，比較各家報導並標明不同立場。本節目由 AI 彙整多家媒體報導，並以合成語音播報。</itunes:summary>
+    <itunes:image href="https://senolee06.github.io/daily-news-podcast/cover.jpg"/>
+    <itunes:category text="News"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:owner><itunes:name>Seno</itunes:name><itunes:email>bones0912@gmail.com</itunes:email></itunes:owner>
+    <item>
+      <title>早辰日報 2027-01-01</title>
+      <description>每日早晨彙整台灣各大報的教育與時事新聞，以及國際局勢，比較各家報導並標明不同立場。本節目由 AI 彙整多家媒體報導，並以合成語音播報。
+
+自由時報（引述中央社） https://news.ltn.com.tw/news/life/breakingnews/5688819
+自由時報（引述中央社） https://news.ltn.com.tw/news/life/breakingnews/5688938
+PeoPo（彙整中央社與工商時報） https://www.peopo.org/news/869622
+聯合新聞網 https://udn.com/news/story/6885/9952821
+中央社 https://www.cna.com.tw/news/afe/202612310151.aspx
+中央社 https://www.cna.com.tw/news/afe/202612310286.aspx
+聯合新聞網 https://udn.com/news/story/7251/9973060
+聯合新聞網 https://udn.com/news/story/7321/9970519
+聯合新聞網 https://udn.com/news/story/7315/9971864
+自由時報 https://news.ltn.com.tw/news/politics/breakingnews/5687748
+自由時報（各報重點一覽） https://news.ltn.com.tw/news/life/breakingnews/5688537
+PeoPo（引述中央社） https://www.peopo.org/news/869641
+風傳媒 https://world.storm.mg/articles/1196535
+半島電視台 https://www.aljazeera.com/
+中央社（東協財經） https://www.cna.com.tw/news/afe/202612313003.aspx
+客家新聞（引述中央社） https://hakkanews.tw/2026/12/31/319764/
+中央社 https://www.cna.com.tw/news/ahel/202612290122.aspx
+中央社 https://www.cna.com.tw/news/aloc/202612280172.aspx</description>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 +0800</pubDate>
+      <guid isPermaLink="true">https://senolee06.github.io/daily-news-podcast/episodes/2027-01-01.mp3</guid>
+      <enclosure url="https://senolee06.github.io/daily-news-podcast/episodes/2027-01-01.mp3" length="2768544" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>早辰日報 2026-12-31</title>
+      <description>每日早晨彙整台灣各大報的教育與時事新聞，以及國際局勢，比較各家報導並標明不同立場。本節目由 AI 彙整多家媒體報導，並以合成語音播報。
+
+中央社 https://www.cna.com.tw/news/ahel/202612290087.aspx
+聯合新聞網 https://udn.com/news/story/6885/9968042
+聯合新聞網 https://udn.com/news/story/6885/9952921
+聯合新聞網 https://udn.com/news/story/6885/9952821
+自由時報 https://news.ltn.com.tw/news/politics/breakingnews/5688236
+中央社 https://www.cna.com.tw/news/aipl/202612300198.aspx
+中央社 https://www.cna.com.tw/news/afe/202612290251.aspx
+中央社（早安世界） https://www.cna.com.tw/news/ahel/202612305001.aspx
+自由時報（各報重點一覽） https://news.ltn.com.tw/news/life/breakingnews/5687435
+中央社（東協財經） https://www.cna.com.tw/news/afe/202612303004.aspx
+半島電視台 https://www.aljazeera.com/
+半島電視台新聞列表 https://www.aljazeera.com/news/
+中央社 https://www.cna.com.tw/news/ahel/202612295002.aspx
+中央社 https://www.cna.com.tw/news/aloc/202612300114.aspx
+中央社 https://www.cna.com.tw/news/ahel/202612290122.aspx</description>
+      <pubDate>Thu, 31 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="true">https://senolee06.github.io/daily-news-podcast/episodes/2026-12-31.mp3</guid>
+      <enclosure url="https://senolee06.github.io/daily-news-podcast/episodes/2026-12-31.mp3" length="2862288" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>早辰日報 2026-12-30</title>
+      <description>每日早晨彙整台灣各大報的教育與時事新聞，以及國際局勢，比較各家報導並標明不同立場。本節目由 AI 彙整多家媒體報導，並以合成語音播報。
+
+中央社 https://www.cna.com.tw/news/ahel/202612290225.aspx
+中央社 https://www.cna.com.tw/news/ahel/202612290036.aspx
+聯合新聞網 https://udn.com/news/story/6928/9968003
+聯合新聞網 https://udn.com/news/story/6885/9968042
+聯合新聞網 https://udn.com/news/story/6885/9967147
+品傳媒 https://pinnews.com.tw/archives/183782
+自由時報 https://news.ltn.com.tw/news/politics/breakingnews/5687207
+中央社 https://www.cna.com.tw/news/aipl/202612240029.aspx
+中央社 https://www.cna.com.tw/news/aopl/202612280271.aspx
+半島電視台 https://www.aljazeera.com/
+安納杜魯新聞社 https://aa.com.tr/en/world/morning-briefing-dec-29-2026/4174163
+中央社 https://www.cna.com.tw/news/aloc/202612290254.aspx
+中央社 https://www.cna.com.tw/news/aloc/202612290056.aspx</description>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="true">https://senolee06.github.io/daily-news-podcast/episodes/2026-12-30.mp3</guid>
+      <enclosure url="https://senolee06.github.io/daily-news-podcast/episodes/2026-12-30.mp3" length="2865888" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>早辰日報 2026-12-29</title>
+      <description>每日早晨彙整台灣各大報的教育與時事新聞，以及國際局勢，比較各家報導並標明不同立場。本節目由 AI 彙整多家媒體報導，並以合成語音播報。
+
+聯合新聞網 https://udn.com/news/story/6885/9952821
+中央社 https://www.cna.com.tw/news/aloc/202612280280.aspx
+自由時報（引述中央社） https://news.ltn.com.tw/news/society/breakingnews/5686240
+中央社 https://www.cna.com.tw/news/afe/202612270017.aspx
+中央社（早安世界） https://www.cna.com.tw/news/ahel/202612285001.aspx
+聯合新聞網（引述世界日報） https://udn.com/news/story/6811/9966017?from=udn-relatednews_ch2
+中央社 https://www.cna.com.tw/news/aipl/202612270069.aspx
+自由時報 https://news.ltn.com.tw/news/politics/paper/1783874
+聯合新聞網 https://udn.com/news/story/10930/9965955
+自由時報（各報重點一覽） https://news.ltn.com.tw/news/life/breakingnews/5685399
+半島電視台 https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know
+維基百科（彙整路透社／BBC／CNN／半島電視台） https://en.wikipedia.org/wiki/2026_Cuba_missile_strikes
+維基新聞事件彙整（路透社／半島電視台／Yle／新華社） https://en.wikipedia.org/wiki/Portal:Current_events</description>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="true">https://senolee06.github.io/daily-news-podcast/episodes/2026-12-29.mp3</guid>
+      <enclosure url="https://senolee06.github.io/daily-news-podcast/episodes/2026-12-29.mp3" length="2914128" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>早辰日報 2026-12-28</title>
+      <description>每日早晨彙整台灣各大報的教育與時事新聞，以及國際局勢，比較各家報導並標明不同立場。本節目由 AI 彙整多家媒體報導，並以合成語音播報。
+
+聯合新聞網 https://udn.com/news/story/6885/9964060
+聯合新聞網 https://udn.com/news/amp/story/6898/9963435
+中央社 https://www.cna.com.tw/news/ahel/202607290113.aspx
+聯合新聞網 https://udn.com/news/story/6885/9952921
+聯合新聞網 https://udn.com/news/story/6885/9930405
+中央社 https://www.cna.com.tw/news/ahel/202612260056.aspx
+聯合新聞網 https://udn.com/news/story/7266/9963461
+聯合新聞網 https://udn.com/news/story/7266/9963552
+自由時報（各報重點一覽） https://news.ltn.com.tw/news/life/breakingnews/5684747
+風傳媒 https://www.storm.mg/article/11194869
+半島電視台 https://www.aljazeera.com/
+半島電視台新聞列表 https://www.aljazeera.com/news/
+遠見《城市學》 https://city.gvm.com.tw/article/135619
+中央社 https://www.cna.com.tw/news/aloc/202612200121.aspx</description>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="true">https://senolee06.github.io/daily-news-podcast/episodes/2026-12-28.mp3</guid>
+      <enclosure url="https://senolee06.github.io/daily-news-podcast/episodes/2026-12-28.mp3" length="2844576" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>早辰日報 2026-12-27</title>
+      <description>每日早晨彙整台灣各大報的教育與時事新聞，以及國際局勢，比較各家報導並標明不同立場。本節目由 AI 彙整多家媒體報導，並以合成語音播報。
+
+聯合新聞網 https://udn.com/news/story/6885/9952821
+聯合新聞網 https://udn.com/news/story/6885/9960475
+中央社 https://www.cna.com.tw/news/ahel/202612260178.aspx
+中央社 https://www.cna.com.tw/news/ahel/202612260098.aspx
+聯合新聞網 https://udn.com/news/story/7266/9963642
+自由時報 https://news.ltn.com.tw/news/life/breakingnews/5684691
+自由時報（LINE TODAY轉載） https://today.line.me/tw/v3/article/EXW5oZQ
+台灣大紀元 https://www.epochtimes.com.tw/n521473/%E6%B6%89%E4%BF%A1%E5%A4%A7%E6%B0%B4%E6%B3%A5%E5%BC%8A%E6%A1%88%E6%8B%92%E6%8E%A5%E8%AD%A6%E8%AA%BF%E9%9B%BB%E8%A9%B1-%E6%9E%97%E5%A7%BF%E5%A6%99%E9%81%AD%E7%BE%88%E6%8A%BC%E7%A6%81%E8%A6%8B.html
+CTWANT https://today.line.me/tw/v3/article/XYm6nBO
+聯合新聞網 https://udn.com/news/story/6809/9962883
+聯合新聞網 https://udn.com/news/story/6656/9963196
+自由時報 https://news.ltn.com.tw/news/politics/breakingnews/5684303
+自由時報（引述中央社） https://news.ltn.com.tw/news/politics/breakingnews/5684626
+Clash Report（引述安納杜魯新聞社） https://clashreport.com/world/articles/riyadh-sees-first-reported-deaths-since-october-as-houthi-saudi-fight-widens-07ape8mzvh7s
+Around Prague（引述半島電視台） https://aroundprague.cz/en/news/us/trump-news-today-december-26-2026-cuba-warship-sighting-lawmakers-warnings-on
+自由時報（各報重點一覽） https://news.ltn.com.tw/news/life/breakingnews/5684126
+聯合新聞網 https://udn.com/news/story/7323/9963569</description>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="true">https://senolee06.github.io/daily-news-podcast/episodes/2026-12-27.mp3</guid>
+      <enclosure url="https://senolee06.github.io/daily-news-podcast/episodes/2026-12-27.mp3" length="2844288" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>早辰日報 2026-12-26</title>
+      <description>每日早晨彙整台灣各大報的教育與時事新聞，以及國際局勢，比較各家報導並標明不同立場。本節目由 AI 彙整多家媒體報導，並以合成語音播報。
+
+聯合新聞網 https://udn.com/news/story/6885/9960475
+聯合新聞網 https://udn.com/news/story/6885/9952821
+中央社 https://www.cna.com.tw/news/aipl/202612240304.aspx
+聯合新聞網 https://udn.com/news/story/10930/9961035
+壹蘋新聞網 https://news.nextapple.com/politics/20261224/BF5CD104223924C818AC8042DCA0C9EA
+自由時報 https://news.ltn.com.tw/news/society/breakingnews/5682711
+自由時報 https://news.ltn.com.tw/news/politics/paper/1783522
+自由時報 https://news.ltn.com.tw/news/society/breakingnews/5682758
+自由時報（各報重點一覽） https://news.ltn.com.tw/news/life/breakingnews/5683282
+中央社 https://www.cna.com.tw/news/aopl/202612250026.aspx
+中央社 https://www.cna.com.tw/news/aipl/202612240017.aspx
+中央社 https://www.cna.com.tw/news/aipl/202612240232.aspx
+PeoPo 公民新聞（引述自由時報與中央社） https://www.peopo.org/news/868848
+風傳媒（引述美聯社） https://world.storm.mg/articles/1194498
+Clash Report（引述半島電視台） https://clashreport.com/world/articles/china-warns-of-massive-disruption-and-chaos-as-trump-vows-to-sign-chip-bill-rahuwlf6kus
+中央社 https://www.cna.com.tw/news/aipl/202612255002.aspx
+聯合新聞網 https://udn.com/news/story/125082/9962031
+遠見《城市學》 https://city.gvm.com.tw/article/135619</description>
+      <pubDate>Sat, 26 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="true">https://senolee06.github.io/daily-news-podcast/episodes/2026-12-26.mp3</guid>
+      <enclosure url="https://senolee06.github.io/daily-news-podcast/episodes/2026-12-26.mp3" length="2974608" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
