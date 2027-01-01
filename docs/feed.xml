@@ -14,6 +14,31 @@
     <itunes:type>episodic</itunes:type>
     <itunes:owner><itunes:name>Seno</itunes:name><itunes:email>bones0912@gmail.com</itunes:email></itunes:owner>
     <item>
+      <title>早辰日報 2027-01-02</title>
+      <description>每日早晨彙整台灣各大報的教育與時事新聞，以及國際局勢，比較各家報導並標明不同立場。本節目由 AI 彙整多家媒體報導，並以合成語音播報。
+
+自由時報 https://news.ltn.com.tw/news/life/breakingnews/5688819
+中央社 https://www.cna.com.tw/news/ahel/202612310080.aspx
+報新聞 https://www.contentplatform.info/articles/648534/lin-yi-chin-resigns-legislator-by-election-lai-ching-te/
+中央社 https://www.cna.com.tw/news/aipl/202701010034.aspx
+聯合新聞網 https://udn.com/news/story/6656/9975308
+自由時報 https://news.ltn.com.tw/news/politics/breakingnews/5689821
+自由時報 https://news.ltn.com.tw/news/politics/breakingnews/5689992
+媒角抵加 https://maygoddejia.com.tw/lin-yi-chin-resigns-tainan-legislator-by-election/
+中央社 https://www.cna.com.tw/news/afe/202612310156.aspx
+聯合新聞網 https://udn.com/news/story/7240/9974038
+中央廣播電台（LINE TODAY） https://today.line.me/tw/v3/article/eLz1ygl
+半島電視台 https://www.aljazeera.com/
+風傳媒 https://world.storm.mg/articles/1196535
+自由時報 https://news.ltn.com.tw/news/life/breakingnews/5689625
+聯合新聞網 https://udn.com/news/story/7266/9973751</description>
+      <pubDate>Sat, 02 Jan 2027 06:00:00 +0800</pubDate>
+      <guid isPermaLink="true">https://senolee06.github.io/daily-news-podcast/episodes/2027-01-02.mp3</guid>
+      <enclosure url="https://senolee06.github.io/daily-news-podcast/episodes/2027-01-02.mp3" length="2859264" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>早辰日報 2027-01-01</title>
       <description>每日早晨彙整台灣各大報的教育與時事新聞，以及國際局勢，比較各家報導並標明不同立場。本節目由 AI 彙整多家媒體報導，並以合成語音播報。
 
@@ -160,34 +185,6 @@ Around Prague（引述半島電視台） https://aroundprague.cz/en/news/us/trum
       <pubDate>Sun, 27 Dec 2026 06:00:00 +0800</pubDate>
       <guid isPermaLink="true">https://senolee06.github.io/daily-news-podcast/episodes/2026-12-27.mp3</guid>
       <enclosure url="https://senolee06.github.io/daily-news-podcast/episodes/2026-12-27.mp3" length="2844288" type="audio/mpeg"/>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>早辰日報 2026-12-26</title>
-      <description>每日早晨彙整台灣各大報的教育與時事新聞，以及國際局勢，比較各家報導並標明不同立場。本節目由 AI 彙整多家媒體報導，並以合成語音播報。
-
-聯合新聞網 https://udn.com/news/story/6885/9960475
-聯合新聞網 https://udn.com/news/story/6885/9952821
-中央社 https://www.cna.com.tw/news/aipl/202612240304.aspx
-聯合新聞網 https://udn.com/news/story/10930/9961035
-壹蘋新聞網 https://news.nextapple.com/politics/20261224/BF5CD104223924C818AC8042DCA0C9EA
-自由時報 https://news.ltn.com.tw/news/society/breakingnews/5682711
-自由時報 https://news.ltn.com.tw/news/politics/paper/1783522
-自由時報 https://news.ltn.com.tw/news/society/breakingnews/5682758
-自由時報（各報重點一覽） https://news.ltn.com.tw/news/life/breakingnews/5683282
-中央社 https://www.cna.com.tw/news/aopl/202612250026.aspx
-中央社 https://www.cna.com.tw/news/aipl/202612240017.aspx
-中央社 https://www.cna.com.tw/news/aipl/202612240232.aspx
-PeoPo 公民新聞（引述自由時報與中央社） https://www.peopo.org/news/868848
-風傳媒（引述美聯社） https://world.storm.mg/articles/1194498
-Clash Report（引述半島電視台） https://clashreport.com/world/articles/china-warns-of-massive-disruption-and-chaos-as-trump-vows-to-sign-chip-bill-rahuwlf6kus
-中央社 https://www.cna.com.tw/news/aipl/202612255002.aspx
-聯合新聞網 https://udn.com/news/story/125082/9962031
-遠見《城市學》 https://city.gvm.com.tw/article/135619</description>
-      <pubDate>Sat, 26 Dec 2026 06:00:00 +0800</pubDate>
-      <guid isPermaLink="true">https://senolee06.github.io/daily-news-podcast/episodes/2026-12-26.mp3</guid>
-      <enclosure url="https://senolee06.github.io/daily-news-podcast/episodes/2026-12-26.mp3" length="2974608" type="audio/mpeg"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
